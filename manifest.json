@@ -1,0 +1,10 @@
+{
+  "name": "JERRY AI Personal Assistant",
+  "short_name": "JERRY AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020711",
+  "theme_color": "#020914",
+  "description": "Your personal voice assistant",
+  "icons": []
+}
